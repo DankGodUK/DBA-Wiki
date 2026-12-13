@@ -1,5 +1,11 @@
 [
   {
+    "id": "1581776005394333707",
+    "author": "tof__",
+    "date": "2026-12-13T20:53:07.663000+00:00",
+    "content": "```\n#Version 8.73.1 (Post Wipe Bug Fix Patch)\n#Bug Fixes:\n- Hud Join button will now include the new events. (Ctrl)\n- Hud Spectate button will now inclide the new events. If participant in Hunter, you lose the ability to spectate.\n- Dragonballs and Reindeers were not spawning on Earth Snow turfs, fixed. (Chast)\n- Rage Unleash and Witness Death Rage effects will no longer occur in balanced stat events. (Ctrl)\n- Whis was the only NPC left out with a Z-Locke exception for Ultra Instinct.\n- Z-Locke players were not able to enter Lab 5, fixed.\n- Z-Locke players were not able to acquire Dual Genes, fixed.\n- Z-Locke players were not able to buy Houses, fixed.\n- Z-Locke players were not able to get Active Mob boost fixed. They will gain it at 3/3.\n- New events registration announcement font fixes.\n- Guild Hunt was missing level rewards fixed. (Johnny)\n- Guild Hunt missing loser rewards added.(Johnny)\n- Guild Hunt missing power up ki ability added. (Johnny)\n- Guild Hunt killing team mates points bug fixed. (Johnny)\n- Missing melee attacks due to Snow removed.(Ace)\n- Snow in HFIL removed.\n- Missing BAW statue added.\n- Arena Challenge was not resetting balanced stats, fixed. (Waffles)\n- Various Runtime errors fixed relating to crystals, saibaman blowup, entrances.\n```"
+  },
+  {
     "id": "1580977134472798351",
     "author": "tof__",
     "date": "2026-12-11T15:58:41.993000+00:00",

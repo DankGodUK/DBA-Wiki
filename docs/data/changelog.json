@@ -1,5 +1,11 @@
 [
   {
+    "id": "1582901111185084578",
+    "author": "tof__",
+    "date": "2026-12-16T23:23:53.787000+00:00",
+    "content": "```\n#Version 8.73.2 (Priority Fix Update)\n#General:\n- Reindeer Crystal rewards have been updated:\n - 40% chance to get 2% Stat Bonus\n - 60% chance to get either Zenni, TP or Level rewards.\n - Crystal drops if the reward rolled is the stat bonus\n - Crystal does not drop if the reward rolled is Zenni, TP or Level as these get applied instantly.\n\n- Guild Hunt level rewards buffed.\n- Guild Hunt GP rewards buffed - awards 150 GP for each Guild Member.\n\n#Bug Fixes:\n- Guild Angel Trials had no cooldown allowing players to over farm GP. Cooldown has been added and a GP reset code upon login to affected guilds.\n- Reindeers were still spawning on the same turfs, fixed. (Chast)\n- Staff Robe bio link issue fixed.\n```"
+  },
+  {
     "id": "1581776005394333707",
     "author": "tof__",
     "date": "2026-12-13T20:53:07.663000+00:00",

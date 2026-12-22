@@ -1,5 +1,11 @@
 [
   {
+    "id": "1585020525061734453",
+    "author": "tof__",
+    "date": "2026-12-22T19:45:41.432000+00:00",
+    "content": "```\n#Version 8.73.3\n#Bug Fixes:\n- Festive Boost is now limited to a one-time use. Remaking or using new keys will no longer allow you to claim the boost.\n- Potara Dance can no longer be used with a player that is not on the same Rebirth as you.\n- Potara Dance can no longer be used with a player that has a significantly weaker stats than you.\n- Gotenks was unable to transform to its Potara Fused because its revert was not resetting vars correctly, fixed. (Waffles)\n- Choco Kame had missing cooldowns, fixed. (Waffles)\n- ZR Portal missing level lock requirements added. (Waffles)\n- Some PVP races were not applying the race specific stat level buffs, fixed. (Waffles)\n- Extra checks added to TNL modifier usage and FCC gym. (Waffles)\n- Race Change Tokens when changing to a PVP race was not applying the correct stat level buffs, fixed.\n- Gotenks Potara Fuse Form icon fixed.\n- Split Form abilities can no longer be used in Guild Hunt event.\n- ITing out of Hakai bug fixed. (Razz/Maya)\n- Names appear under the player as \"The Hunted\" in the hunter event, defeating the purpose of camouflage, fixed. (Ctrl)\n\n- Various run time errors fixed below:\n- House interior mob rooms null checks, bad clients etc.\n- Scatter and projectile attacks on dead players causing null issues\n- Punch now verifies the combat target still exists before recording the attacker or knocking it out.\n- Target cycling runtime issues\n- HUD map function stop issues\n- Future Vegeta portal prompt now safely handles disconnects and cancellation\n- Same with dialogues for Dabura and Master Roshi\n- Simulator PC extra checks\n- King Kai rebirth ordering when it comes to inventory clearing before the player is reset and abort safety checks if the player leaves during selection.\n```"
+  },
+  {
     "id": "1582901111185084578",
     "author": "tof__",
     "date": "2026-12-16T23:23:53.787000+00:00",

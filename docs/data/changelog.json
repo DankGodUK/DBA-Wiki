@@ -1,5 +1,11 @@
 [
   {
+    "id": "1586843558466293813",
+    "author": "tof__",
+    "date": "2026-12-27T20:29:46.466000+00:00",
+    "content": "```\n#Version 8.73.4\n#General:\n- Z-Locke challengers can now access PVP races.\n\n#Bug Fixes:\n- Fixed Krillin Super Race which was missing on Race Change Token and Zeno menu lists. (Ctrl/Smo)\n- Fixed King Vegeta and King Kai NPCs that could freeze the player if they did not have the correct PL req for their respective trainings. (Momo/Daiki)\n- Fixed Desk Turf density issues inside FCC. (Jv)\n- Fixed Fusion Dance Guild Member corruption issues with new robust name and save handling. (Nick)\n\nNote: Krillin's new SR race special techniques will be dropping tomorrow with some of the skill card art and icons being finalised.\n```"
+  },
+  {
     "id": "1585020525061734453",
     "author": "tof__",
     "date": "2026-12-22T19:45:41.432000+00:00",

@@ -1,5 +1,11 @@
 [
   {
+    "id": "1587929672925053050",
+    "author": "tof__",
+    "date": "2026-12-30T20:25:36.332000+00:00",
+    "content": "```\n#Version 8.73.5\n- Krillin Solar Feint technique added - leaves an explosive after image upon dashing that forces the enemy to briefly lose target and damages an aoe around the after image\n- Krillin Scatter Shot Crossfire technique added - homing 4 blast scatter that spawns above the enemy and drops causing aoe damage\n- Krilling Kienzan Double Back technique added - a kienzan that boomerangs upon hitting an enemy and deals extra damage to enemies in line on its return\n\n#Bug Fixes:\n- UT req has been removed from Dimension Portal reqs. (Zatos)\n- Grand Maze req has been removed from Dimension Portal reqs. (Zatos)\n- UI Sign revert and trans issues fixed. (Zatos)\n- Fixed Hakai Jail IT and pk issues. (Chast)\n```"
+  },
+  {
     "id": "1586843558466293813",
     "author": "tof__",
     "date": "2026-12-27T20:29:46.466000+00:00",
